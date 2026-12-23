@@ -108,3 +108,9 @@ SHA256  EIE575_实验完整包_20261123.zip               35d75a1fd7d3add1fdeedd
 - 研究目标是识别收益、代价与适用边界，**不声称降低了真实事故概率**。
 - G1 借鉴 Speed-Aware V2X Congestion Control 的按状态分配思路，建立同平台速度基线，不把 Veins 数值称为该论文的复现。
 - 所有结论限定在已测的消息、控制器、PHY/MAC、速度与四车道设置内，不外推到其他无线参数。
+
+## 许可范围
+
+[MIT + NO CLAUDE（MITNC-1.0）](LICENSE) 仅适用于 han088693-debug 有权独立授权的原创工具和文档，包括 `simulation_mcp/` 中可独立授权的部分。
+
+`TABR_project/` 和 `S1_starter/` 仿真工程沿用原有条款。涉及 Veins 和 OMNeT++ 的代码遵循[工程来源说明](TABR_project/README.md#来源)中的 GPL-2.0-or-later 和 OMNeT++ 随附许可。课程材料、小组共同成果、第三方内容及打包归档均不在本次授权范围内。
